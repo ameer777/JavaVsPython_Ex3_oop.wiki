@@ -6,3 +6,4 @@ the details about the computer we used:
 ### This are the results we got: (time measured in seconds):
 
 ![image](https://user-images.githubusercontent.com/74486538/104637707-d2bf1080-56ad-11eb-904f-001be40568ae.png)
+
