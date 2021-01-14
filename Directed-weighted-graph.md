@@ -42,3 +42,7 @@ connected_component - this function returns an id list of all the nodes in the s
 
 connected_components- this function returns a lists inside list each list contains the id of all nodes in the same connected component in the graph,
 ![image](https://user-images.githubusercontent.com/74323809/104128879-ab490a80-5372-11eb-93be-888cf515150a.png)
+
+explain about connected_components,connected_component:
+
+![image](https://secureservercdn.net/160.153.137.40/662.aa9.myftpupload.com/wp-content/uploads/2020/05/strongly-connected-components-e1590309905602.png)
