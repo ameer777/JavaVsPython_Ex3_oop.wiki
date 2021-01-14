@@ -20,6 +20,8 @@ This class represents a Directed (positive) Weighted Graph Theory Algorithms.
 
 contains a DiGraph,
 
+![image](https://lh3.googleusercontent.com/vruV9m9OPZgS8UZP6URnPaAwL9jrifCFvdlJKkS6UsTXEjso1K2vDNCx5p_n7zDaKC-gBTk=s170)
+
 this method creats a new graph and load the properties of a new graph from a json format,
 ![image](https://user-images.githubusercontent.com/74323809/104128415-12b18b00-5370-11eb-89d9-33e29c7236be.png)
 
