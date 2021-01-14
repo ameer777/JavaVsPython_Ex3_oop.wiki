@@ -19,8 +19,7 @@ class represents a directional weighted graph, represented by a dictionary. The 
 This class represents a Directed (positive) Weighted Graph Theory Algorithms.
 
 contains a DiGraph,
-
-![image](https://lh3.googleusercontent.com/vruV9m9OPZgS8UZP6URnPaAwL9jrifCFvdlJKkS6UsTXEjso1K2vDNCx5p_n7zDaKC-gBTk=s170)
+![image](https://user-images.githubusercontent.com/74486538/104634960-f97b4800-56a9-11eb-84e5-b517bd7ab154.png)
 
 this method creats a new graph and load the properties of a new graph from a json format,
 ![image](https://user-images.githubusercontent.com/74323809/104128415-12b18b00-5370-11eb-89d9-33e29c7236be.png)
