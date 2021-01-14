@@ -1,3 +1,3 @@
 # Welcome to the Ex3_oop wiki!
 this repository we implemented the regular Graph Theory algorithms for a directed weighted graph. the main algorithms used are the Dijkstra algorithm. You can read about the algorithms [here](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm).
-Example of a graph with 10 nodes and edges:https://camo.githubusercontent.com/9cf333787c46629983815fb2a5f774a7c5af01d857e6fc45e4f0e4a3b887fb1b/68747470733a2f2f69312e77702e636f6d2f616c676f726974686d732e7475746f7269616c686f72697a6f6e2e636f6d2f66696c65732f323031352f30352f47726170682d4246532e676966
+Example of a graph with 10 nodes and edges:
